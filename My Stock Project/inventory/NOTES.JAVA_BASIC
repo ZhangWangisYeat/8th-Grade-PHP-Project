@@ -1,0 +1,718 @@
+NOTES.JAVA_BASIC
+
+public static void main(String[] args) {
+	String[] salary = {"10,000", "50,000", "75,000", "100,000"}
+}
+
+totalSalaries = 0;
+
+public class Employee {
+	totalSalaries += employee.parseInt(salary);
+}
+
+// object: is a copy of a class that shares the same inherent properties but with defined args; they have states and properties.
+
+// class: can be defined as a template/blueprint that describes the behavior/state that the object of its type supports.
+
+// class names should be capitalized as a convention
+
+// Use public access modifier if we want to make the method or property visible from anywhere, other classes, and instances of the object. Use the private access modifier if you want to make the method or property visible in its own class only. Avoid public fields except for constants.
+
+// A method is basically a behavior. A class can contain many methods. It is in methods where the logics are written, data is manipulated and all the actions are executed.
+
+// Instance Variables − Each object has its unique set of instance variables. An object's state is created by the values assigned to these instance variables.
+
+
+
+
+<Notes from Video>
+
+1. Class: The class is a blueprint (plan) of the instance of a class (object). It can be defined as a template which describes the data and behaviour associated with its instance.
+
+Example: Blueprint of the house is class.
+2. Object: The object is an instance of a class. It is an entity which has behaviour and state.
+
+Example: A car is an object whose states are: brand, color, number-plate.
+Behaviour: Running on the road.
+3. Method: The behaviour of an object is the method.
+
+Example: The fuel indicator indicates the amount of fuel left in the car.
+4. Instance variables: Every object has its own unique set of instance variables. The state of an object is generally created by the values that are assigned to these instance variables.
+
+Example: Steps to compile and run a java program in a console
+
+javac example.java
+java example
+
+public class example { 
+  public static void main (String[] args) {
+        System.out.println("example!");
+    }
+}
+Output
+example!
+Note: When the class is public, the name of the file has to be the class name.
+
+The Basic Syntax:
+
+1. Comments in Java
+
+
+There are three types of comments in Java. 
+
+ i. Single line Comment
+
+// System.out.println("example!");
+ii. Multi-line Comment
+
+/*
+    System.out.println("example!");
+    System.out.println("Alice!");
+*/
+iii. Documentation Comment. Also called a doc comment.
+
+/** documentation */
+2. Source File Name
+
+The name of a source file should exactly match the public class name with the extension of .java. The name of the file can be a different name if it does not have any public class. Assume you have a public class example.
+
+example.java // valid syntax
+gfg.java // invalid syntax
+3. Case Sensitivity
+
+Java is a case-sensitive language, which means that the identifiers AB, Ab, aB, and ab are different in Java.
+
+System.out.println("Alice"); // valid syntax
+system.out.println("Alice"); // invalid syntax
+4. Class Names
+
+i. The first letter of the class should be in Uppercase (lowercase is allowed, but not discouraged).
+
+ii. If several words are used to form the name of the class, each inner word’s first letter should be in Uppercase. Underscores are allowed, but not recommended. Also allowed are numbers and currency symbols, although the latter are also discouraged because the are used for a special purpose (for inner and anonymous classes).
+
+class MyJavaProgram    // valid syntax
+class 1Program         // invalid syntax
+class My1Program       // valid syntax
+class $Program         // valid syntax, but discouraged
+class My$Program       // valid syntax, but discouraged (inner class Program inside the class My)
+class myJavaProgram    // valid syntax, but discouraged
+5. public static void main(String [] args)
+
+The method main() is the main entry point into a Java program; this is where the processing starts. Also allowed is the signature public static void main(String… args).
+
+6. Method Names
+
+i. All the method names should start with a lowercase letter.
+
+ii. If several words are used to form the name of the method, then each first letter of the inner word should be in Uppercase. Underscores are allowed, but not recommended. Also allowed are digits and currency symbols.
+
+public void employeeRecords() // valid syntax
+public void EmployeeRecords() // valid syntax, but discouraged
+7. Identifiers in java
+
+Identifiers are the names of local variables, instance and class variables, labels, but also the names for classes, packages, modules and methods. All Unicode characters are valid, not just the ASCII subset. 
+
+i. All identifiers can begin with a letter, a currency symbol or an underscore (_). According to the convention, a letter should be lower case for variables.
+
+ii. The first character of identifiers can be followed by any combination of letters, digits, currency symbols and the underscore. The underscore is not recommended for the names of variables. Constants (static final attributes and enums) should be in all Uppercase letters.
+
+iii. Most importantly identifiers are case-sensitive.
+
+iv. A keyword cannot be used as an identifier since it is a reserved word and has some special meaning.
+
+Legal identifiers: MinNumber, total, ak74, hello_world, $amount, _under_value
+Illegal identifiers: 74ak, -amount
+8. White-spaces in Java
+
+A line containing only white-spaces, possibly with the comment, is known as a blank line, and the Java compiler totally ignores it.
+
+9. Access Modifiers: These modifiers control the scope of class and methods.
+
+Access Modifiers: default, public, protected, private
+Non-access Modifiers: final, abstract, strictfp
+
+
+
+
+VARIABLES NOTES
+
+
+
+Variable in Java is a data container that saves the data values during Java program execution. Every variable is assigned a data type that designates the type and quantity of value it can hold. Variable is a memory location name of the data.
+
+A variable is a name given to a memory location. It is the basic unit of storage in a program.
+
+The value stored in a variable can be changed during program execution.
+A variable is only a name given to a memory location, all the operations done on the variable effects that memory location.
+In Java, all the variables must be declared before use.
+How to declare variables?
+We can declare variables in java as pictorially depicted below as a visual aid.
+
+
+
+From the image, it can be easily perceived that while declaring a variable, we need to take care of two things that are:
+
+1. Datatype: Type of data that can be stored in this variable. 
+
+2. Dataname: Name that was given to the variable. 
+
+In this way, a name can only be given to a memory location. It can be assigned values in two ways: 
+
+Variable Initialization
+Assigning value by taking input
+How to initialize variables?
+It can be perceived with the help of 3 components that are as follows:
+
+datatype: Type of data that can be stored in this variable.
+variable_name: Name given to the variable.
+value: It is the initial value stored in the variable.
+
+
+Illustrations: 
+
+float simpleInterest; 
+// Declaring float variable
+int time = 10, speed = 20; 
+// Declaring and Initializing integer variable
+char var = 'h'; 
+// Declaring and Initializing character variable
+Types of Variables in Java
+Now let us discuss different types of variables which are listed as follows: 
+
+Local Variables
+Instance Variables
+Static Variables
+
+
+Let us discuss the traits of every variable been up here in detail.
+
+1. Local Variables 
+
+A variable defined within a block or method or constructor is called a local variable. 
+
+These variables are created when the block is entered, or the function is called and destroyed after exiting from the block or when the call returns from the function.
+The scope of these variables exists only within the block in which the variable is declared. i.e., we can access these variables only within that block.
+Initialization of the local variable is mandatory before using it in the defined scope.
+
+/*package whatever //do not write package name here */
+// Contributed by Shubham Jain
+import java.io.*;
+ 
+class example {
+    public static void main(String[] args)
+    {
+        int var = 10; // Declared a Local Variable
+        // This variable is local to this main method only
+        System.out.println("Local Variable: " + var);
+    }
+}
+Output
+Local Variable: 10
+2. Instance Variables
+
+Instance variables are non-static variables and are declared in a class outside any method, constructor, or block. 
+
+As instance variables are declared in a class, these variables are created when an object of the class is created and destroyed when the object is destroyed.
+Unlike local variables, we may use access specifiers for instance variables. If we do not specify any access specifier, then the default access specifier will be used.
+Initialization of Instance Variable is not Mandatory. Its default value is 0
+Instance Variable can be accessed only by creating objects.
+
+/*package whatever //do not write package name here */
+ 
+import java.io.*;
+ 
+class example {
+ 
+    public String geek; // Declared Instance Variable
+ 
+    public example()
+    { // Default Constructor
+ 
+        this.geek = "Shubham Jain"; // instializing Instance Variable
+    }
+//Main Method
+    public static void main(String[] args)
+    {
+ 
+        // Object Creation
+        example name = new example();
+        // Displaying O/P
+        System.out.println("Geek name is: " + name.geek);
+    }
+}
+Output
+Geek name is: Shubham Jain
+3. Static Variables
+
+Static variables are also known as Class variables. 
+
+These variables are declared similarly as instance variables. The difference is that static variables are declared using the static keyword within a class outside any method constructor or block.
+Unlike instance variables, we can only have one copy of a static variable per class irrespective of how many objects we create.
+Static variables are created at the start of program execution and destroyed automatically when execution ends.
+Initialization of Static Variable is not Mandatory. Its default value is 0
+If we access the static variable like the Instance variable (through an object), the compiler will show the warning message, which won’t halt the program. The compiler will replace the object name with the class name automatically.
+If we access the static variable without the class name, the compiler will automatically append the class name.
+
+/*package whatever //do not write package name here */
+ 
+import java.io.*;
+ 
+class example {
+   
+  public static String geek = "Shubham Jain";         //Declared static variable
+   
+    public static void main (String[] args) {
+        
+      //geek variable can be accessed withod object creation
+      //Displaying O/P
+      //example.geek --> using the static variable
+        System.out.println("Geek Name is : "+example.geek);
+    }
+}
+Output
+Geek Name is : Shubham Jain
+Differences between the Instance variable Vs. the Static variables
+Now let us do discuss the differences between the Instance variable Vs. the Static variables
+
+Each object will have its copy of the instance variable, whereas We can only have one copy of a static variable per class irrespective of how many objects we create.
+Changes made in an instance variable using one object will not be reflected in other objects as each object has its own copy of the instance variable. In the case of static, changes will be reflected in other objects as static variables are common to all objects of a class.
+We can access instance variables through object references, and Static Variables can be accessed directly using the class name.
+
+
+
+
+
+
+
+
+
+
+
+
+
+An array declaration has two components: the type and the name. type declares the element type of the array. The element type determines the data type of each element that comprises the array. Like an array of integers, we can also create an array of other primitive data types like char, float, double, etc., or user-defined data types (objects of a class). Thus, the element type for the array determines what type of data the array will hold. 
+
+Example: 
+
+// both are valid declarations
+int intArray[]; 
+or int[] intArray; 
+
+byte byteArray[];
+short shortsArray[];
+boolean booleanArray[];
+long longArray[];
+float floatArray[];
+double doubleArray[];
+char charArray[];
+
+// an array of references to objects of
+// the class MyClass (a class created by
+// user)
+MyClass myClassArray[]; 
+
+Object[]  ao,        	// array of Object
+Collection[] ca;  		// array of Collection
+                     	// of unknown type
+Although the first declaration establishes that intArray is an array variable, no actual array exists. It merely tells the compiler that this variable (intArray) will hold an array of the integer type. To link intArray with an actual, physical array of integers, you must allocate one using new and assign it to intArray. 
+
+Instantiating an Array in Java
+When an array is declared, only a reference of an array is created. To create or give memory to the array, you create an array like this: The general form of new as it applies to one-dimensional arrays appears as follows: 
+
+var-name = new type [size];
+Here, type specifies the type of data being allocated, size determines the number of elements in the array, and var-name is the name of the array variable that is linked to the array. To use new to allocate an array, you must specify the type and number of elements to allocate.
+
+Example: 
+
+int intArray[];   //declaring array
+intArray = new int[20];  // allocating memory to array
+OR 
+
+int[] intArray = new int[20]; // combining both statements in one
+
+Note: 
+
+The elements in the array allocated by new will automatically be initialized to zero (for numeric types), false (for boolean), or null (for reference types). Refer Default array values in Java
+Obtaining an array is a two-step process. First, you must declare a variable of the desired array type. Second, you must allocate the memory to hold the array, using new, and assign it to the array variable. Thus, in Java, all arrays are dynamically allocated.
+
+Array Literal
+In a situation where the size of the array and variables of the array are already known, array literals can be used. 
+
+ int[] intArray = new int[]{ 1,2,3,4,5,6,7,8,9,10 }; 
+ // Declaring array literal
+The length of this array determines the length of the created array.
+There is no need to write the new int[] part in the latest versions of Java.
+Accessing Java Array Elements using for Loop
+Each element in the array is accessed via its index. The index begins with 0 and ends at (total array size)-1. All the elements of array can be accessed using Java for Loop.
+
+ // accessing the elements of the specified array
+for (int i = 0; i < arr.length; i++)
+  System.out.println("Element at index " + i + 
+                                " : "+ arr[i]);
+Implementation:
+
+// Java program to illustrate creating an array
+// of integers,  puts some values in the array,
+// and prints each value to standard output.
+ 
+class example
+{
+    public static void main (String[] args)
+    {        
+      // declares an Array of integers.
+      int[] arr;
+         
+      // allocating memory for 5 integers.
+      arr = new int[5];
+         
+      // initialize the first elements of the array
+      arr[0] = 10;
+         
+      // initialize the second elements of the array
+      arr[1] = 20;
+         
+      //so on...
+      arr[2] = 30;
+      arr[3] = 40;
+      arr[4] = 50;
+         
+      // accessing the elements of the specified array
+      for (int i = 0; i < arr.length; i++)
+         System.out.println("Element at index " + i +
+                                      " : "+ arr[i]);         
+    }
+}
+Output
+Element at index 0 : 10
+Element at index 1 : 20
+Element at index 2 : 30
+Element at index 3 : 40
+Element at index 4 : 50
+Time Complexity: O(n)
+
+Auxiliary Space : O(1)
+
+You can also access java arrays using foreach loops. 
+ 
+
+Blank Diagram - Page 1 (10)
+
+Arrays of Objects
+An array of objects is created like an array of primitive type data items in the following way. 
+
+ Student[] arr = new Student[7]; //student is a user-defined class
+The studentArray contains seven memory spaces each of the size of student class in which the address of seven Student objects can be stored. The Student objects have to be instantiated using the constructor of the Student class, and their references should be assigned to the array elements in the following way. 
+
+Student[] arr = new Student[5];
+
+// Java program to illustrate creating
+//  an array of objects
+ 
+class Student
+{
+    public int roll_no;
+    public String name;
+    Student(int roll_no, String name)
+    {
+        this.roll_no = roll_no;
+        this.name = name;
+    }
+}
+ 
+// Elements of the array are objects of a class Student.
+public class example
+{
+    public static void main (String[] args)
+    {
+        // declares an Array of integers.
+        Student[] arr;
+ 
+        // allocating memory for 5 objects of type Student.
+        arr = new Student[5];
+ 
+        // initialize the first elements of the array
+        arr[0] = new Student(1,"aman");
+ 
+        // initialize the second elements of the array
+        arr[1] = new Student(2,"vaibhav");
+ 
+        // so on...
+        arr[2] = new Student(3,"shikar");
+        arr[3] = new Student(4,"dharmesh");
+        arr[4] = new Student(5,"mohit");
+ 
+        // accessing the elements of the specified array
+        for (int i = 0; i < arr.length; i++)
+            System.out.println("Element at " + i + " : " +
+                        arr[i].roll_no +" "+ arr[i].name);
+    }
+}
+Output
+Element at 0 : 1 aman
+Element at 1 : 2 vaibhav
+Element at 2 : 3 shikar
+Element at 3 : 4 dharmesh
+Element at 4 : 5 mohit
+Time Complexity: O(n)
+
+Auxiliary Space : O(1)
+
+What happens if we try to access elements outside the array size?
+JVM throws ArrayIndexOutOfBoundsException to indicate that the array has been accessed with an illegal index. The index is either negative or greater than or equal to the size of an array.
+
+
+public class example
+{
+    public static void main (String[] args)
+    {
+        int[] arr = new int[2];
+        arr[0] = 10;
+        arr[1] = 20;
+ 
+        for (int i = 0; i <= arr.length; i++)
+            System.out.println(arr[i]);
+    }
+}
+Runtime error 
+
+Exception in thread "main" java.lang.ArrayIndexOutOfBoundsException: 2
+    at example.main(File.java:12)
+Output
+
+10
+20
+Multidimensional Arrays
+Multidimensional arrays are arrays of arrays with each element of the array holding the reference of other arrays. These are also known as Jagged Arrays. A multidimensional array is created by appending one set of square brackets ([]) per dimension. Examples: 
+
+int[][] intArray = new int[10][20]; //a 2D array or matrix
+int[][][] intArray = new int[10][20][10]; //a 3D array
+
+public class multiDimensional
+{
+    public static void main(String args[])
+    {
+        // declaring and initializing 2D array
+        int arr[][] = { {2,7,9},{3,6,1},{7,4,2} };
+ 
+        // printing 2D array
+        for (int i=0; i< 3 ; i++)
+        {
+            for (int j=0; j < 3 ; j++)
+                System.out.print(arr[i][j] + " ");
+ 
+            System.out.println();
+        }
+    }
+}
+Output
+2 7 9 
+3 6 1 
+7 4 2 
+Blank Diagram - Page 1 (13)
+
+Passing Arrays to Methods
+Like variables, we can also pass arrays to methods. For example, the below program passes the array to method sum to calculate the sum of the array’s values.
+
+
+// Java program to demonstrate
+// passing of array to method
+ 
+public class Test
+{   
+    // Driver method
+    public static void main(String args[])
+    {
+        int arr[] = {3, 1, 2, 5, 4};
+         
+        // passing array to method m1
+        sum(arr);
+     
+    }
+ 
+    public static void sum(int[] arr)
+    {
+        // getting sum of array values
+        int sum = 0;
+         
+        for (int i = 0; i < arr.length; i++)
+            sum+=arr[i];
+         
+        System.out.println("Sum of array values: " + sum);
+    }
+}
+Output
+sum of array values : 15
+Time Complexity: O(n)
+
+Auxiliary Space : O(1)
+
+Returning Arrays from Methods
+As usual, a method can also return an array. For example, the below program returns an array from method m1. 
+
+
+// Java program to demonstrate
+// return of array from method
+ 
+class Test
+{   
+    // Driver method
+    public static void main(String args[])
+    {
+        int arr[] = m1();
+         
+        for (int i = 0; i < arr.length; i++)
+            System.out.print(arr[i]+" ");
+     
+    }
+ 
+    public static int[] m1()
+    {
+        // returning  array
+        return new int[]{1,2,3};
+    }
+}
+Output
+1 2 3 
+
+Time Complexity: O(n)
+
+Auxiliary Space : O(1)
+
+Class Objects for Arrays
+Every array has an associated Class object, shared with all other arrays with the same component type. 
+
+
+class TestRun
+{
+	public static void main(String args[])
+	{
+		int intArray[] = new int[3];
+		byte byteArray[] = new byte[3];
+		short shortsArray[] = new short[3];
+
+		String[] strArray = new String[3];
+
+		System.out.println(int.Array.getClass());
+		System.out.println(int.Array.getClass().getSuperclass());
+		System.out.println(byteArray.getCLass());
+		System.out.println(shortsArray.getClass());
+		System.out.println(strArray.getClass());
+
+	}
+}
+
+
+ARRAYS (MULTIDIMENTIONAL ARRAYS)
+
+Multidimensional arrays in simplest terms are defined as an array of arrays.
+
+data_type[1st dimension][2nd dimension][]..[Nth dimension] array_name = new data_type[size1][size2]….[sizeN];
+
+where:
+
+data_type: Type of data to be stored in the array. For example: int, char, etc.
+dimension: The dimension of the array created.
+For example: 1D, 2D, etc.
+array_name: Name of the array
+size1, size2, …, sizeN: Sizes of the dimensions respectively.
+Examples:
+
+Two dimensional array:
+int[][] twoD_arr = new int[10][20];
+
+Three dimensional array:
+int[][][] threeD_arr = new int[10][20][30];
+Size of multidimensional arrays: The total number of elements that can be stored in a multidimensional array can be calculated by multiplying the size of all the dimensions.
+
+For example:
+The array int[][] x = new int[10][20w] can store a total of (10*20) = 200 elements.
+Similarly, array int[][][] x = new int[5][10][20] can store a total of (5*10*20) = 1000 elements.
+
+Two – dimensional Array (2D-Array)
+Two – dimensional array is the simplest form of a multidimensional array. A two – dimensional array can be seen as an array of one – dimensional array for easier understanding.
+
+Indirect Method of Declaration:
+
+Declaration – Syntax:
+data_type[][] array_name = new data_type[x][y];
+        For example: int[][] arr = new int[10][20];
+        
+Initialization – Syntax:
+array_name[row_index][column_index] = value;
+        For example: arr[0][0] = 1;
+        
+Example:
+
+
+class example {
+    public static void main(String[] args)
+    {
+  
+        int[][] arr = new int[10][20];
+        arr[0][0] = 1;
+  
+        System.out.println("arr[0][0] = " + arr[0][0]);
+    }
+}
+Output:
+arr[0][0] = 1
+Direct Method of Declaration:
+
+Syntax:
+
+
+data_type[][] array_name = {
+                             {valueR1C1, valueR1C2, ....}, 
+                             {valueR2C1, valueR2C2, ....}
+                           };
+
+For example: int[][] arr = {{1, 2}, {3, 4}};
+Example:
+
+
+class example {
+    public static void main(String[] args)
+    {
+  
+        int[][] arr = { { 1, 2 }, { 3, 4 } };
+  
+        for (int i = 0; i < 2; i++)
+            for (int j = 0; j < 2; j++)
+                System.out.println("arr[" + i + "][" + j + "] = "
+                                   + arr[i][j]);
+    }
+}
+
+Output:
+arr[0][0] = 1
+arr[0][1] = 2
+arr[1][0] = 3
+arr[1][1] = 4
+Accessing Elements of Two-Dimensional Arrays
+Elements in two-dimensional arrays are commonly referred by x[i][j] where ‘i’ is the row number and ‘j’ is the column number.
+
+Syntax:
+
+x[row_index][column_index]
+For example:
+
+int[][] arr = new int[10][20];
+arr[0][0] = 1;
+The above example represents the element present in first row and first column.
+
+Note: In arrays if size of array is N. Its index will be from 0 to N-1. Therefore, for row_index 2, actual row number is 2+1 = 3.
+
+Example:
+
+
+class GFG {
+    public static void main(String[] args)
+    {
+  
+        int[][] arr = { { 1, 2 }, { 3, 4 } };
+  
+        System.out.println("arr[0][0] = " + arr[0][0]);
+    }
+}
+Output:
+arr[0][0] = 1;
